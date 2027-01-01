@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="料理を暮らしの習慣として。初心者からでもはじめられる料理教室です。">
+  <meta name="robots" content="noindex">
+  <!-- 検索にヒットさせないため -->
+  <title>暮らしの料理教室 | Kitchen Life (学習用デモ)</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="#" aria-label="トップへ">
+        <span class="logo__jp">暮らしの料理教室</span>
+        <span class="logo__en">KITCHEN LIFE (学習用デモ)</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-button__line"></span><span class="menu-button__line"></span><span class="menu-button__line"></span>
+      </button>
+    </div>
+  </header>
+  <nav class="drawer" id="global-nav" aria-hidden="true">
+    <div class="drawer__inner">
+      <p class="drawer__label">MENU</p>
+      <a href="#message">伝えたいこと</a>
+      <a href="#item">教室でできること</a>
+      <a href="#voice">受講者の声</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#access">アクセス</a>
+      <a class="drawer__cta" href="#access">体験レッスンへ</a>
+    </div>
+  </nav>
+  <div class="drawer-overlay"></div>
+
+  <main>
+    <section class="hero" aria-label="メインビジュアル">
+      <img src="img/main_visual.webp" alt="料理教室で笑顔で調理する参加者">
+      <div class="hero__content">
+        <p class="hero__lead">毎日の食卓を、もっと自分らしく。</p>
+        <h1>料理が、暮らしを<br>変えはじめる</h1>
+        <a class="hero__button" href="#message">教室について見る</a>
+      </div>
+    </section>
+
+    <section class="section message" id="message">
+      <div class="section-heading"><p class="section-heading__en">MESSAGE</p><h2>伝えたいこと</h2></div>
+      <div class="message__lead"><p>料理は、特別な才能がなくても。</p><p>暮らしのひとつの習慣になるために。</p></div>
+      <article class="feature-row">
+        <div class="feature-row__image"><img src="img/message_img1.webp" alt="料理を楽しむ20代の女性"></div>
+        <div class="feature-row__body"><p class="feature-row__number">01</p><h3>一人暮らしの食卓を、安心に</h3><p>忙しい日でも続けられる、無理のない献立づくりを。食材の選び方から基本の調理まで、一緒に身につけます。</p></div>
+      </article>
+      <article class="feature-row feature-row--reverse">
+        <div class="feature-row__image"><img src="img/message_img2.webp" alt="健康を意識して料理を作る女性"></div>
+        <div class="feature-row__body"><p class="feature-row__number">02</p><h3>健康を、日々の選択から</h3><p>食べることをもっとよく知ると、体の調子や気分にも変化が。年齢やライフスタイルに合う食習慣を見つけます。</p></div>
+      </article>
+      <article class="feature-row">
+        <div class="feature-row__image"><img src="img/message_img3.webp" alt="家族で楽しく食事をする様子"></div>
+        <div class="feature-row__body"><p class="feature-row__number">03</p><h3>「今さら」ではなく、今を楽しむ</h3><p>料理に興味がなかった人でも大丈夫。肩ひじを張らず、毎日の暮らしにそっと取り入れられることからはじめます。</p></div>
+      </article>
+    </section>
+
+    <section class="section section--warm item" id="item">
+      <div class="section-heading"><p class="section-heading__en">CLASS</p><h2>教室でできること</h2></div>
+      <div class="item-grid">
+        <article class="item-card"><img src="img/item_image1.webp" alt="基本の調理レッスン"><p class="item-card__number">01</p><h3>おいしいをつくる基本</h3><p>包丁、加熱、味つけ。小さなポイントから料理の土台を学びます。</p></article>
+        <article class="item-card"><img src="img/item_image2.webp" alt="献立を考えるレッスン"><p class="item-card__number">02</p><h3>続く献立の組み立て方</h3><p>冷蔵庫の食材やその日の気分から、無理なく献立を考える力を育てます。</p></article>
+        <article class="item-card"><img src="img/item_image3.webp" alt="食卓を囲む時間"><p class="item-card__number">03</p><h3>食卓を楽しむ習慣</h3><p>ひとりでも、家族とでも。食卓をその日のよい時間に変える方法を学びます。</p></article>
+      </div>
+    </section>
+
+    <section class="section voice" id="voice">
+      <div class="section-heading"><p class="section-heading__en">VOICE</p><h2>受講者の声</h2></div>
+      <div class="voice-grid">
+        <article class="voice-card"><img src="img/voice_image1.webp" alt="受講者の声"><div><p class="voice-card__age">30代・主婦</p><blockquote>習った料理が、忙しい平日のほっとする時間になりました。基礎からしっかり学べるので、本当に初心者こそおすすめです！</blockquote></div></article>
+        <article class="voice-card"><img src="img/voice_image2.webp" alt="受講者の声"><div><p class="voice-card__age">60代・定年退職</p><blockquote>健康のために始めましたが、調理すること自体が楽しいものだと知りました。週末の料理担当が楽しみです。</blockquote></div></article>
+        <article class="voice-card"><img src="img/voice_image3.webp" alt="受講者の声"><div><p class="voice-card__age">20代・会社員</p><blockquote>同じ未経験の受講生同士で笑いながら作業できるので、毎週のレッスンがリフレッシュの時間になっています。</blockquote></div></article>
+      </div>
+    </section>
+
+    <section class="section section--warm faq" id="faq">
+      <div class="section-heading"><p class="section-heading__en">FAQ</p><h2>よくある質問</h2></div>
+      <div class="accordion">
+        <article class="accordion__item"><button class="accordion__button" type="button" aria-expanded="false"><span><b>Q.</b> 料理初心者でも大丈夫ですか？</span><i class="fa-solid fa-plus" aria-hidden="true"></i></button><div class="accordion__panel" role="region"><p>はい、大丈夫です。包丁や火加減の基本から丁寧にご案内します。料理経験がない方を対象にしています。</p></div></article>
+        <article class="accordion__item"><button class="accordion__button" type="button" aria-expanded="false"><span><b>Q.</b> 持ち物は必要ですか？</span><i class="fa-solid fa-plus" aria-hidden="true"></i></button><div class="accordion__panel" role="region"><p>エプロンと持ち帰り用の容器をお持ちください。調理道具や食材は教室でご用意します。</p></div></article>
+        <article class="accordion__item"><button class="accordion__button" type="button" aria-expanded="false"><span><b>Q.</b> 体験レッスンはありますか？</span><i class="fa-solid fa-plus" aria-hidden="true"></i></button><div class="accordion__panel" role="region"><p>はい、ございます。教室の雰囲気やレッスンの進め方を体験してから、継続を決めていただけます。</p></div></article>
+        <article class="accordion__item"><button class="accordion__button" type="button" aria-expanded="false"><span><b>Q.</b> 食物アレルギーがある場合は相談できますか？</span><i class="fa-solid fa-plus" aria-hidden="true"></i></button><div class="accordion__panel" role="region"><p>お申し込み前にお問い合わせください。内容を確認し、対応できるレッスンをご案内します。</p></div></article>
+      </div>
+    </section>
+
+    <section class="access" id="access">
+      <div class="access__body">
+        <div class="section-heading section-heading--left"><p class="section-heading__en">ACCESS</p><h2>教室へのご案内</h2></div>
+        <dl class="access__details">
+          <div><dt>教室名</dt><dd>暮らしの料理教室 Kitchen Life</dd></div>
+          <div><dt>所在地</dt><dd>〒000-0000 東京都○○区○○1-2-3</dd></div>
+          <div><dt>営業時間</dt><dd>10:00 - 18:00（火・水定休）</dd></div>
+          <div><dt>お電話</dt><dd><a href="tel:0000000000">000-000-0000</a></dd></div>
+        </dl>
+        <a class="access__button" href="mailto:hello@example.com">体験レッスンに申し込む</a>
+      </div>
+      <div class="access__map"><iframe title="教室周辺地図" src="https://www.google.com/maps?q=Tokyo&z=14&output=embed" loading="lazy"></iframe></div>
+    </section>
+  </main>
+  <footer class="footer"><p>&copy; Kitchen Life Cooking School (学習用デモ)</p></footer>
+  <a class="back-to-top" href="#" aria-label="トップへ戻る"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></a>
+  <script src="js/script.js"></script>
+</body>
+</html>
