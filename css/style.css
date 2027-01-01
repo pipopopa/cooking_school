@@ -284,7 +284,7 @@ body.menu-open {
 
 .feature-row {
   display: grid;
-  grid-template-columns: 58% 42%;
+  grid-template-columns: 44% 56%;
   align-items: center;
   margin-bottom: 88px;
 }
@@ -294,7 +294,7 @@ body.menu-open {
 }
 
 .feature-row--reverse {
-  grid-template-columns: 42% 58%;
+  grid-template-columns: 56% 44%;
 }
 
 .feature-row--reverse .feature-row__image {
